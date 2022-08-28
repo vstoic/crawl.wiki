@@ -1,5 +1,5 @@
 Welcome to the Crawl wiki!
 
-*[Background & Overview](https://github.com/vstoic/crawl/wiki/Background-&-Overview)
-*[Functionality & MVPs](https://github.com/vstoic/crawl/wiki/Functionality-and-MVPs)
-*[Group Members](https://github.com/vstoic/crawl/wiki/Group-Members-and-Work-Breakdown)
+* [Background & Overview](https://github.com/vstoic/crawl/wiki/Background-&-Overview)
+* [Functionality & MVPs](https://github.com/vstoic/crawl/wiki/Functionality-and-MVPs)
+* [Group Members](https://github.com/vstoic/crawl/wiki/Group-Members-and-Work-Breakdown)
