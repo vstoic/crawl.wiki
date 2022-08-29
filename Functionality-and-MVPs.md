@@ -60,6 +60,7 @@
 * Orange - #F17F26
 * White - #000000
 * Green - #0D7258 
+* Text Color - Grey - #727272
 #### Fonts
 * Titles - Black Mango
 * Headers - quicksand light (bold)
