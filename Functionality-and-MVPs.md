@@ -55,3 +55,7 @@
 #### Messages
 * Create new message
 * Message index
+#### Color Scheme 
+Orange - F17F26
+White - 000000
+Green - 0D7258 
