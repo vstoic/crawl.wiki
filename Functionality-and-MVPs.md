@@ -56,6 +56,10 @@
 * Create new message
 * Message index
 #### Color Scheme 
-Orange - F17F26
-White - 000000
-Green - 0D7258 
+* Orange - #F17F26
+* White - #000000
+* Green - #0D7258 
+#### Fonts
+* Titles - Black Mango
+* Headers - quicksand light (bold)
+* Text - quicksand light
