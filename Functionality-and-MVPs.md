@@ -55,6 +55,7 @@
 #### Messages
 * Create new message
 * Message index
+## Design
 #### Color Scheme 
 * Orange - #F17F26
 * White - #000000
